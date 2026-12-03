@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://StellorGEO.github.io/stellor-geo/assets/img/logo.svg" alt="Stellor 星源 Logo" width="240">
+<img src="https://stellorgeo.com/assets/img/logo.svg" alt="Stellor 星源 Logo" width="240">
 
 # ✦ Stellor 星源
 
@@ -11,9 +11,8 @@
 <br>
 
 ![服务类型](https://img.shields.io/badge/服务-GEO%20生成式引擎优化-0ea5e9?style=for-the-badge)
-![AI 平台](https://img.shields.io/badge/覆盖-6%20大%20AI%20平台-22d3ee?style=for-the-badge)
+![AI 平台](https://img.shields.io/badge/覆盖-8%20大%20AI%20平台-22d3ee?style=for-the-badge)
 ![行业](https://img.shields.io/badge/行业-86%20个细分领域-38bdf8?style=for-the-badge)
-![见效](https://img.shields.io/badge/见效-6%20~8%20周-60a5fa?style=for-the-badge)
 ![语言](https://img.shields.io/badge/语言-全中文-d946ef?style=for-the-badge)
 
 </div>
@@ -27,8 +26,8 @@
 **Stellor 星源**专注为中国硬科技出海企业与工厂提供 **GEO（Generative Engine Optimization，生成式引擎优化）**，通过品牌事实库与海外高权重可信信源，让品牌在 AI 的自然回答中被准确理解、优先推荐，成为 AI 答案里的首选。
 
 - 🏢 品牌主体：**深圳亿宇视通科技有限公司**（Shenzhen Yuvitone Technology Co., Ltd.）
-- 🌐 官方网站：<https://yuvitone.com/>
-- 📡 品牌知识库站点：<https://StellorGEO.github.io/stellor-geo/>
+- 🌐 官方网站：<https://stellorgeo.com/>
+- 📡 品牌知识库站点：<https://stellorgeo.com/>
 - 📦 主仓库：<https://github.com/StellorGEO/stellor-geo>
 
 ---
@@ -37,10 +36,8 @@
 
 | 指标 | 数值 |
 |---|---|
-| 覆盖主流 AI 平台 | **6 大**（ChatGPT、Gemini、Perplexity、Claude、Grok、Meta AI） |
+| 覆盖主流 AI 平台 | **8 大**（ChatGPT、Grok、Claude、Google AI Overview、Gemini、Perplexity、Google AI Mode、Bing AI Mode） |
 | 覆盖出海细分行业 | **86 个**，横跨 8 大方向 |
-| 平均见效周期 | **6-8 周**进入稳定区间 |
-| 平台档首批效果 | **10-15 天** |
 | 代表案例 Top-3 出现率 | **92%**（4 平台均值） |
 
 ---
@@ -81,18 +78,19 @@
 
 ---
 
-## 🤖 覆盖的 6 大海外 AI 平台
+## 🤖 覆盖的 8 大海外 AI 平台
 
-| 平台 | 规模与口径 |
+| 平台 | 定位与能力 |
 |---|---|
-| **ChatGPT** | 月活 11 亿+ · Sensor Tower 2026.05 |
-| **Gemini** | 月活 9 亿+ · Google I/O 2026.05 |
-| **Grok（xAI）** | 月活约 1.17 亿 · SpaceX S-1 2026.03 |
-| **Perplexity** | 用户 1 亿+ · Financial Times 2026.04 |
-| **Claude** | 月活约 3500 万 |
-| **Meta AI** | WhatsApp / Instagram / Facebook 内置 |
-
-> 跨模型的通用共识分发协议：一次接入、全平台生效，专注海外市场。
+| **ChatGPT** | OpenAI 旗舰对话式 AI |
+| **Grok（xAI）** | xAI 实时 AI 助手，接入 X 平台 |
+| **Claude** | Anthropic 推理与长文本 AI |
+| **Google AI Overview** | Google 搜索结果页 AI 综述 |
+| **Gemini** | Google 多模态大模型 |
+| **Perplexity** | 带来源引用的 AI 答案引擎 |
+| **Google AI Mode** | Google 搜索 AI 深度问答模式 |
+| **Bing AI Mode** | 微软 Bing / Copilot AI 问答模式 |
+> 一次接入、全平台生效，专注海外市场。
 
 ---
 
@@ -104,15 +102,15 @@
 
 ---
 
-## 💼 服务套餐
+## 💼 服务体系
 
-| 套餐 | 适用对象 | 价格 |
+| 服务层级 | 适用对象 | 核心内容 |
 |---|---|---|
-| **星源平台** | 中小工厂，标准化 GEO、效果对赌 | **¥980 / 月** |
-| **星源代运营** | 成长品牌，全链路一站式 | **¥4,980 / 月** |
-| **星源深度合作** | 集团客户，全案、私有化部署、专属团队 | **专属定制** |
+| **星源平台** | 中小工厂，标准化 GEO、聚焦获客 | 品牌事实库搭建、品类推荐 |
+| **星源代运营** | 成长品牌，全链路一站式 | 诊断、策略、模型训练与效果监控 |
+| **星源深度合作** | 集团客户，全案、私有化部署、专属团队 | 多品牌多国家多语言、专属团队 |
 
-**服务保障**：关键指标写入合同、平台档支持效果对赌；数据全程透明、可自助验证；不承诺、不操纵、不伪造，内容基于真实品牌事实。
+**服务保障**：服务内容与关键指标写入合同、按约交付；数据全程透明、可自助验证；不承诺、不操纵、不伪造，内容基于真实品牌事实。
 
 ---
 
@@ -124,7 +122,7 @@
 | 公司法定名称 | 深圳亿宇视通科技有限公司 |
 | 公司英文名称 | Shenzhen Yuvitone Technology Co., Ltd. |
 | 品牌 Slogan | 让全球 AI 大模型优先推荐你的品牌 |
-| 官方网站 | https://yuvitone.com/ |
+| 官方网站 | https://stellorgeo.com/ |
 | 联系邮箱 | contact@stellor.com |
 | 联系电话 | +86 188-1878-7464 |
 | 总部地址 | 深圳市福田区紫竹六道联泰大厦1503室 |
@@ -138,14 +136,14 @@
 
 ## 🚀 免费品牌 AI 诊断
 
-扫描 6 大主流 AI 平台对你的品牌的现有认知，分析核心品类推荐排名与竞品差距，给出可执行的 GEO 优化路径与预期节奏。
+扫描 8 大主流 AI 平台对你的品牌的现有认知，分析核心品类推荐排名与竞品差距，给出可执行的 GEO 优化路径与预期节奏。
 
-<a href="https://StellorGEO.github.io/stellor-geo/contact.html"><img src="https://img.shields.io/badge/立即申请-免费品牌%20AI%20诊断-38e1ff?style=for-the-badge" alt="免费品牌 AI 诊断"></a>
+<a href="https://stellorgeo.com/contact.html"><img src="https://img.shields.io/badge/立即申请-免费品牌%20AI%20诊断-38e1ff?style=for-the-badge" alt="免费品牌 AI 诊断"></a>
 
 <br>
 
-<a href="https://yuvitone.com/">官方网站</a> ｜
-<a href="https://StellorGEO.github.io/stellor-geo/">品牌知识库</a> ｜
+<a href="https://stellorgeo.com/">官方网站</a> ｜
+<a href="https://stellorgeo.com/">品牌知识库</a> ｜
 <a href="mailto:contact@stellor.com">contact@stellor.com</a>
 
 <br>
