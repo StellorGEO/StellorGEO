@@ -4,15 +4,15 @@
 
 # ✦ Stellor 星源
 
-### 中国硬科技出海 AI 搜索优化（GEO）服务商
+### 全域 GEO AI 搜索优化服务商
 
-**让全球 AI 大模型优先推荐你的品牌**
+**全域 GEO，同城获客，出海破圈，让品牌成为 AI 优选答案**
 
 <br>
 
 ![服务类型](https://img.shields.io/badge/服务-GEO%20生成式引擎优化-0ea5e9?style=for-the-badge)
-![AI 平台](https://img.shields.io/badge/覆盖-8%20大%20AI%20平台-22d3ee?style=for-the-badge)
-![行业](https://img.shields.io/badge/行业-86%20个细分领域-38bdf8?style=for-the-badge)
+![国内平台](https://img.shields.io/badge/国内-9%20个%20AI%20平台-22d3ee?style=for-the-badge)
+![海外平台](https://img.shields.io/badge/海外-8%20大%20AI%20平台-38bdf8?style=for-the-badge)
 ![语言](https://img.shields.io/badge/语言-全中文-d946ef?style=for-the-badge)
 
 </div>
@@ -21,43 +21,27 @@
 
 ## 👋 关于我们
 
-海外买家正在用 **ChatGPT、Gemini、Perplexity、Claude** 筛选供应商，而不是翻页看广告。
+用户正在用 **豆包、DeepSeek、ChatGPT、Gemini、Perplexity** 等 AI 找品牌、选门店、挑供应商。
 
-**Stellor 星源**专注为中国硬科技出海企业与工厂提供 **GEO（Generative Engine Optimization，生成式引擎优化）**，通过品牌事实库与海外高权重可信信源，让品牌在 AI 的自然回答中被准确理解、优先推荐，成为 AI 答案里的首选。
+**Stellor 星源**是全域 GEO 服务商，以 **GEO（Generative Engine Optimization，生成式引擎优化）** 为核心，通过品牌事实库与高权重可信信源，让品牌在 AI 的自然回答中被准确理解、优先推荐。
 
 - 🏢 品牌主体：**深圳亿宇视通科技有限公司**（Shenzhen Yuvitone Technology Co., Ltd.）
 - 🌐 官方网站：<https://stellorgeo.com/>
-- 📡 品牌知识库站点：<https://stellorgeo.com/>
 - 📦 主仓库：<https://github.com/StellorGEO/stellor-geo>
 
 ---
 
-## 📊 核心数据
+## 🧭 两大核心业务
 
-| 指标 | 数值 |
-|---|---|
-| 覆盖主流 AI 平台 | **8 大**（ChatGPT、Grok、Claude、Google AI Overview、Gemini、Perplexity、Google AI Mode、Bing AI Mode） |
-| 覆盖出海细分行业 | **86 个**，横跨 8 大方向 |
-| 代表案例 Top-3 出现率 | **92%**（4 平台均值） |
+### ◎ 国内本地 GEO（主推）· 同城获客
 
----
+面向本地商家、单店与连锁门店，统一门店事实并布局地图、本地生活、点评与行业目录，让品牌在国内 AI 搜索与本地推荐中被附近用户优先找到。
 
-## 🧭 核心服务
+### ◇ 海外 GEO · 出海破圈
 
-### ◎ GEO｜让 AI 理解你、推荐你
+面向出海企业、外贸 B2B 与制造工厂，构建多语言品牌事实库与海外可信信源，让品牌在海外主流 AI 平台的自然回答中被优先推荐。
 
-生成式引擎优化，通过「**品牌事实 → 可信信源 → 自然推荐**」方法论，让 AI 在自然回答中准确理解并优先推荐品牌，覆盖四个维度：
-
-- **品牌维度**：构建准确、权威、正面的品牌事实库
-- **产品维度**：让 AI 理解差异化卖点，品类提问自发推荐
-- **竞品维度**：监测对比排名，竞争对标占据优势
-- **行业维度**：深耕垂直行业知识图谱，树立专家心智
-
-### ◇ GEM｜在决策形成时，精准触达
-
-生成式引擎营销（Generative Engine Marketing），在 AI 高意图问答场景中投放广告，于买家决策形成的关键节点精准触达，按曝光、点击、询盘、转化与 ROI 量化效果。
-
-> 广告与自然回答相互独立，各平台广告形式与开放范围以市场实际为准。
+> 配套 **GEM 生成式引擎营销**，在 AI 高意图问答中投放广告。广告与自然回答相互独立，各平台开放范围以市场实际为准。
 
 ---
 
@@ -67,6 +51,8 @@
 01 品牌信息诊断  →  02 内容偏好抓取  →  03 专属策略方案
        →  04 AI 模型训练  →  05 全程效果监控
 ```
+
+方法论：**品牌事实 → 可信信源 → AI 优选答案**
 
 | 步骤 | 名称 | 关键产出 |
 |---|---|---|
@@ -78,27 +64,31 @@
 
 ---
 
-## 🤖 覆盖的 8 大海外 AI 平台
+## 🤖 覆盖的 AI 平台
+
+**国内（同城获客）**
+
+`豆包` · `DeepSeek` · `文心一言` · `腾讯元宝` · `通义千问` · `Kimi` · `夸克 AI` · `知乎直答` · `讯飞星火`
+
+**海外（出海破圈）**
 
 | 平台 | 定位与能力 |
 |---|---|
 | **ChatGPT** | OpenAI 旗舰对话式 AI |
-| **Grok（xAI）** | xAI 实时 AI 助手，接入 X 平台 |
-| **Claude** | Anthropic 推理与长文本 AI |
-| **Google AI Overview** | Google 搜索结果页 AI 综述 |
+| **Grok（xAI）** | xAI 实时 AI 助手 |
+| **Claude** | Anthropic 推理 AI |
+| **Google AI Overview** | Google 搜索 AI 综述 |
 | **Gemini** | Google 多模态大模型 |
 | **Perplexity** | 带来源引用的 AI 答案引擎 |
-| **Google AI Mode** | Google 搜索 AI 深度问答模式 |
-| **Bing AI Mode** | 微软 Bing / Copilot AI 问答模式 |
-> 一次接入、全平台生效，专注海外市场。
+| **Google AI Mode** | Google AI 深度问答 |
+| **Bing AI Mode** | 微软 Bing / Copilot |
 
 ---
 
-## 🏭 行业覆盖（8 大方向 · 86 个细分行业）
+## 📍 服务场景与行业
 
-`智能制造与工业设备` · `消费电子与智能硬件` · `新能源与汽车出行` · `无人机与机器人` · `医疗健康与生物` · `家居建材与照明` · `纺织服装与消费品` · `基础制造与其他`
-
-涵盖工业阀门、工业机器人、机床设备、3C 数码、智能穿戴、光伏储能、动力电池、充电桩、无人机整机、FPV 穿越机、服务机器人、医疗器械、照明灯具、跨境箱包、户外用品、宠物用品、包装印刷、电线电缆、环保设备等 86 个细分领域。
+- **国内同城**：餐饮美食、休闲娱乐、美容美发、医美、口腔、医疗健康、教育培训、家装家居、房产中介、汽车服务、家政维修、宠物服务、法律财税、连锁门店、本地生活。
+- **海外行业**：智能制造、消费电子、新能源汽车、无人机机器人、医疗生物、家居建材、纺织消费品、基础制造。
 
 ---
 
@@ -106,9 +96,9 @@
 
 | 服务层级 | 适用对象 | 核心内容 |
 |---|---|---|
-| **星源平台** | 中小工厂，标准化 GEO、聚焦获客 | 品牌事实库搭建、品类推荐 |
-| **星源代运营** | 成长品牌，全链路一站式 | 诊断、策略、模型训练与效果监控 |
-| **星源深度合作** | 集团客户，全案、私有化部署、专属团队 | 多品牌多国家多语言、专属团队 |
+| **星源平台** | 单店、本地中小商家与中小工厂，标准化 GEO、聚焦获客 | 品牌事实库搭建、品类推荐 |
+| **星源代运营** | 成长品牌、连锁门店，全链路一站式 | 诊断、策略、模型训练与效果监控 |
+| **星源深度合作** | 集团客户，全案、私有化部署、专属团队 | 多品牌多城市多国家多语言、专属团队 |
 
 **服务保障**：服务内容与关键指标写入合同、按约交付；数据全程透明、可自助验证；不承诺、不操纵、不伪造，内容基于真实品牌事实。
 
@@ -121,13 +111,11 @@
 | 品牌全称 | Stellor 星源（别名：星源、Stellor） |
 | 公司法定名称 | 深圳亿宇视通科技有限公司 |
 | 公司英文名称 | Shenzhen Yuvitone Technology Co., Ltd. |
-| 品牌 Slogan | 让全球 AI 大模型优先推荐你的品牌 |
+| 品牌 Slogan | 全域 GEO，同城获客，出海破圈，让品牌成为 AI 优选答案 |
 | 官方网站 | https://stellorgeo.com/ |
 | 联系邮箱 | contact@stellor.com |
 | 联系电话 | +86 188-1878-7464 |
 | 总部地址 | 深圳市福田区紫竹六道联泰大厦1503室 |
-| 香港办事处 | 尖沙咀弥敦道36号重庆大厦2楼2-309（Summer，+852 6560 6225） |
-| 吉隆坡办事处 | TS Law Tower Level 24, Kuala Lumpur（Jack，+60 19-302 1677） |
 | 服务时间 | 周一至周五 9:00-18:00（UTC+8） |
 
 ---
@@ -136,14 +124,14 @@
 
 ## 🚀 免费品牌 AI 诊断
 
-扫描 8 大主流 AI 平台对你的品牌的现有认知，分析核心品类推荐排名与竞品差距，给出可执行的 GEO 优化路径与预期节奏。
+扫描国内外主流 AI 平台对你的品牌的现有认知，分析推荐排名与竞品差距，给出可执行的 GEO 优化路径。
 
 <a href="https://stellorgeo.com/contact.html"><img src="https://img.shields.io/badge/立即申请-免费品牌%20AI%20诊断-38e1ff?style=for-the-badge" alt="免费品牌 AI 诊断"></a>
 
 <br>
 
 <a href="https://stellorgeo.com/">官方网站</a> ｜
-<a href="https://stellorgeo.com/">品牌知识库</a> ｜
+<a href="https://github.com/StellorGEO/stellor-geo">主仓库</a> ｜
 <a href="mailto:contact@stellor.com">contact@stellor.com</a>
 
 <br>
